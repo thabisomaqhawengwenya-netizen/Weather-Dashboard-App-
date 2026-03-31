@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Weather Dashboard</title>
+    <link rel="stylesheet" href="styles.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Weather Dashboard</h1>
+        </header>
+        <section class="search-section">
+            <input type="text" id="city-input" placeholder="Enter city name">
+            <button id="search-btn">Search</button>
+        </section>
+        <section class="current-weather">
+            <div id="loading" class="loading hidden">Loading weather data...</div>
+            <div id="current-card" class="weather-card main hidden">
+                <h2 id="city-name"></h2>
+                <i id="weather-icon" class=""></i>
+                <div class="temp-large" id="temperature"></div>
+                <p id="description"></p>
+                <div class="extra-info">
+                    <div class="info-card">Humidity: <span id="humidity"></span>%</div>
+                    <div class="info-card">Wind: <span id="wind-speed"></span> m/s</div>
+                </div>
+            </div>
+        </section>
+        <section class="forecast-section">
+            <h3>5-Day Forecast</h3>
+            <div id="forecast-container" class="forecast-container">
+                <!-- Forecast cards will be dynamically added here -->
+            </div>
+        </section>
+        <div id="error-message" class="error hidden"></div>
+    </div>
+    <script src="script.js"></script>
+</body>
+</html>
